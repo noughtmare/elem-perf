@@ -1,0 +1,7 @@
+packages: the-lib, the-exe
+
+package the-lib
+  optimization: True
+
+package the-exe
+  optimization: False
